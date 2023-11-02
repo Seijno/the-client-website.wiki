@@ -10,6 +10,7 @@ Daarom willen ze een platform waar mensen zoals een marktplaats omgeving kunnen 
 ## Inhoudsopgaven
 * Analyseren
 * Ontwerpen
+* Tussen presentaties
 * Bouwen
 * Integreren
 * Testen  
