@@ -33,4 +33,4 @@ Vorige keer liet ik de basis layout zien van de site, dit keer ging ik meer in o
 
 ### Reflectie
 Ik ben blij met de feedback die ik heb gekregen, het is een stuk specifieker als de vorige keer.
-Mijn plan is om in de komende week de feedback punten te benoemen en aan te passen. Verder ga ik nog een keer ontwerpen zodat ik misschien op betere pagina's kom.
+Mijn plan is om in de komende week de feedback punten te benoemen en aan te passen zoals het veranderen van de "tag" naar "categorie". Verder ga ik nog een keer ontwerpen zodat ik misschien op betere pagina's kom.
